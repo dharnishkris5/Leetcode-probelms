@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [2256-minimum-average-difference](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/2256-minimum-average-difference) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -151,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/1201-ugly-number-iii) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
