@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/0234-palindrome-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
