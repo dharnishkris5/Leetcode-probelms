@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3345-smallest-divisible-digit-product-i](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3483-unique-3-digit-even-numbers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Array
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/dharnishkris5-maker/Leetcode-probelms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/dharnishkris5/Leetcode-probelms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
